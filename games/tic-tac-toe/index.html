@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tic-Tac-Toe</title><meta name="description" content="Play against a friend or the computer."><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../shared/ui/game.css"></head>
+<body><main><div class="row"><a class="home" href="../../">All games</a><button id="mute" type="button"></button></div>
+<h1>Tic-Tac-Toe</h1>
+<div class="row"><select id="mode" aria-label="Opponent"><option value="easy">Computer: easy</option><option value="medium">Computer: medium</option><option value="hard">Computer: hard</option><option value="two">Two players</option></select></div>
+<p id="status" role="status"></p><div id="board" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:20rem;margin:auto"></div>
+<p id="tally"></p><div class="row"><button id="again">Play again</button><button id="reset">Reset scores</button></div></main><script type="module" src="game.js"></script></body></html>

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emoji Quiz</title><meta name="description" content="Guess the word from the emoji before time runs out."><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../shared/ui/game.css"></head>
+<body><main><div class="row"><a class="home" href="../../">All games</a><button id="mute" type="button"></button></div>
+<h1>Emoji Quiz</h1>
+<div id="menu"><p>Pick a category. 20 seconds per question.</p><div class="row" id="cats"></div></div>
+<div id="quiz" hidden><p id="info"></p><p id="clue" style="font-size:4rem;margin:.5rem" aria-live="polite"></p><div class="row" id="options"></div>
+<p id="note" role="status"></p><div class="row"><button id="hint">Hint</button><button id="next">Next</button></div></div>
+<div id="results" hidden><h2 id="total"></h2><ul id="review" style="list-style:none;padding:0"></ul><button id="again">Choose category</button></div></main><script type="module" src="game.js"></script></body></html>
