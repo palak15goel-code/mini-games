@@ -10,7 +10,7 @@ Browser mini-game site. Paste this file into a new chat to give an assistant the
 - Every game: touch, mouse and keyboard; pause when hidden; mute; reduced motion; first load under 1 MB.
 
 ## Layout
-index.html, games.json, shared/ (core, services, ui), games/<name>/, pages/
+index.html (game cards are written in the HTML), pages/, shared/, games/<name>/
 
 ## Status
 Phase 1: foundation. Next: first game.
